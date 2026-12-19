@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Харнесс проекта</title>
+<style>
+  :root{--ink:#1f1b2e;--muted:#5b5475;--line:#e7e3f3;--bg:#f7f6fc;--card:#fff;--accent:#6C5CE7;--accent2:#A99BFF;--good:#1f9d6b;--bad:#d64545}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,"Segoe UI",Inter,Roboto,sans-serif}
+  .wrap{max-width:920px;margin:0 auto;padding:40px 20px 64px}
+  .hero{background:linear-gradient(135deg,#6C5CE7 0%,#8B7CF6 55%,#A99BFF 100%);color:#fff;border-radius:18px;padding:28px 30px}
+  .hero small{opacity:.85;letter-spacing:.04em;text-transform:uppercase;font-size:12px}
+  .hero h1{margin:6px 0 10px;font-size:30px;line-height:1.2}
+  .hero p{margin:0;font-size:17px;max-width:720px}
+  .meta{margin-top:14px;font-size:13px;opacity:.9}
+  h2{font-size:20px;margin:36px 0 12px}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:20px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .kpi b{display:block;font-size:26px;line-height:1.2}
+  .kpi span{color:var(--muted);font-size:13px}
+  .kpi i{font-style:normal;font-size:13px}
+  .up{color:var(--good)} .down{color:var(--bad)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .bar{display:grid;grid-template-columns:150px 1fr 110px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+  .bar .track{background:#efedf8;border-radius:6px;height:14px;overflow:hidden}
+  .bar .fill{background:linear-gradient(90deg,var(--accent),var(--accent2));height:100%;border-radius:6px}
+  .bar .v{text-align:right;font-variant-numeric:tabular-nums}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}
+  th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.03em}
+  td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+  ul{margin:0;padding-left:20px}
+  .foot{margin-top:40px;color:var(--muted);font-size:12px}
+ .hflow{max-width:740px;margin:auto;text-align:center}.htile{background:#f4f2fc;border:1px solid #e7e3f3;border-radius:12px;padding:15px;overflow-wrap:anywhere}.htile b,.htile small{display:block}.htile b{color:#5141b8;font-size:17px}.htile small{color:var(--muted);margin-top:5px}.harrow{color:#7060df;font-size:24px;line-height:1.4}.hbranches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.hbranches.two{grid-template-columns:repeat(2,minmax(0,1fr))}.card:has(table){overflow-x:auto}td{vertical-align:top;overflow-wrap:anywhere}tbody tr:nth-child(even){background:#f7f6fc}th{background:#f4f2fc}table{min-width:650px}@media(max-width:600px){.hbranches,.hbranches.two{grid-template-columns:1fr}} </style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <small>Grade Analytica · Модуль 4</small>
+    <h1>Харнесс проекта</h1>
+    <p>Как правила, агенты и инструменты превращают исходные данные в воспроизводимое исследование доступности ИТ-ипотеки.</p>
+    <div class="meta">Конфигурация проекта · источник: файлы репозитория · собрано 19.12.2026</div>
+  </section>
+
+  <div class="kpis"><div class="kpi"><span>Субагенты</span><b>2</b></div><div class="kpi"><span>Skills</span><b>1</b></div><div class="kpi"><span>MCP-серверы</span><b>1</b></div>
+  </div>
+
+  <h2>Схема взаимодействия</h2><div class="card"><div class="hflow"><div class="htile"><b>Пользователь</b><small>Задача, согласование плана и проверка</small></div><div class="harrow" aria-hidden="true">↓</div><div class="htile"><b>Codex / OpenCode</b><small>Агент и конфигурация проекта</small></div><div class="harrow" aria-hidden="true">↓</div><div class="htile"><b>AGENTS.md</b><small>Правила и методика</small></div><div class="harrow" aria-hidden="true">↓</div><div class="hbranches"><div class="htile"><b>Субагенты</b><small>plan-reviewer, result-reviewer</small></div><div class="htile"><b>Skills</b><small>html-report</small></div><div class="htile"><b>MCP</b><small>mortgage-memory · настроен</small></div></div><div class="harrow" aria-hidden="true">↓</div><div class="htile"><b>scripts/</b><small>Загрузка → расчёты → сборка</small></div><div class="harrow" aria-hidden="true">↓</div><div class="htile"><b>data/</b><small>Сырые снимки и обработанные результаты</small></div><div class="harrow" aria-hidden="true">↓</div><div class="hbranches two"><div class="htile"><b>report.html</b><small>Аналитика и калькулятор</small></div><div class="htile"><b>harness.html</b><small>Архитектура проекта</small></div></div></div></div><h2>Компоненты и права доступа</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th>Элемент</th><th>Тип</th><th>Файл настройки</th><th>Назначение в проекте</th><th>Права</th></tr></thead>
+      <tbody><tr><td>AGENTS.md</td><td>Правила</td><td>AGENTS.md</td><td>Фиксирует методику, структуру и ограничения исследования</td><td>Не править raw, не коммитить секреты</td></tr><tr><td>plan-reviewer</td><td>Субагент</td><td>.opencode/agents/plan-reviewer.md</td><td>До сбора данных проверяет PLAN.md и источники. Вердикт пишет только в PLAN_REVIEW.md.</td><td>Запись только PLAN_REVIEW.md; shell по подтверждению</td></tr><tr><td>result-reviewer</td><td>Субагент</td><td>.opencode/agents/result-reviewer.md</td><td>Сверяет 2–3 числа отчёта с датированным снимком первоисточника.</td><td>Чтение PLAN.md, report.html и raw; остальное запрещено</td></tr><tr><td>html-report</td><td>Skill</td><td>.opencode/skills/html-report/SKILL.md</td><td>Единый шаблон и воспроизводимое оформление отчётов</td><td>Отдельные права не заданы</td></tr><tr><td>mortgage-memory</td><td>MCP</td><td>opencode.json</td><td>Проектная память метрик knowledge/</td><td>Чтение и поиск разрешены; удаление и управление проектом запрещены</td></tr><tr><td>golden-check</td><td>Primary agent</td><td>opencode.json</td><td>Контрольный вопрос checks/golden-question.txt</td><td>Только mortgage-memory_bm_read</td></tr><tr><td>Сборка</td><td>Команда</td><td>README.md, scripts/</td><td>Пересчёт из снимков и сборка HTML</td><td>Shell по подтверждению; build_harness разрешён в конфигурации</td></tr></tbody>
+    </table>
+  </div>
+
+  <h2>Как работали</h2>
+  <div class="card"><ul>
+    <li>Источник: AGENTS.md, opencode.json, .opencode/</li>
+    <li>Скрипт: <code>scripts/build_harness.py</code></li>
+    <li>План одобрен до выгрузки. Финальная сборка выполнена с помощью ChatGPT после остановки Codex.</li>
+  </ul></div>
+
+  <h2>Что не подключено и не проверено</h2>
+  <div class="card"><ul>
+    <li>Playwright, Context7 и GitHub MCP не подключены: достаточно локальных снимков и Git CLI. Независимый вызов result-reviewer и golden-check через MCP не выполнен; Подключение проектного MCP mortgage-memory подтверждено командой opencode mcp list. Вызовы агентов не завершены из-за лимитов модели.</li>
+  </ul></div>
+
+  <p class="foot">Собрано из файлов проекта по шаблону html-report.</p>
+</div>
+</body>
+</html>
